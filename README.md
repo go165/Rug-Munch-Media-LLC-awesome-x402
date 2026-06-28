@@ -13,6 +13,7 @@ x402 is an open protocol that uses HTTP status code 402 (Payment Required) to en
 | Service | Tools | Chains | URL |
 |---------|-------|--------|-----|
 | **Rug Munch Intelligence (RMI)** | 221 | 13 (Base, ETH, Solana, BSC, Arbitrum, Polygon, Avalanche, Fantom, Gnosis, Optimism, TRON, BTC, SEPA) | https://rugmunch.io/.well-known/x402 |
+| **400860 Radar** | Agent security policy, spend firewall, seller checkout repair, market intel, paid MCP launch readiness | Base | https://api.400860.xyz/.well-known/x402 |
 
 *Submit a PR to add your x402 service!*
 
